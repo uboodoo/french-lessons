@@ -12,7 +12,7 @@ The `website` folder holds everything the site needs: `index.html`, `french-less
 
 ## Changing the lessons (in source.zip)
 - `src/week1.js` and so on: the story, activities and words for each week.
-- `src/art.js` and `src/cast.js`: the pictures.
+- `src/art.js`, `src/cast.js` and `src/cast2.js`: the pictures.
 - `audio/`: one mp3 for each French line. Replace any of them with your own recording under the same name.
 - `node build.mjs` checks everything and makes the finished files in `dist/`.
 
